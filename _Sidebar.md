@@ -1,9 +1,12 @@
 <a align="center"> ![descarteaqui.](https://github.com/DS-2018-1/descarteaqui/blob/master/imagens/logonova.jpg) </a>
 
 ## Planos de Projeto
-* :white_check_mark:  [Plano de Gerenciamento do Requisitos](https://github.com/DS-2018-1/descarteaqui/wiki/Plano-de-Gerenciamento-de-Requisitos)
+* :white_check_mark:  [Gerenciamento do Requisitos](https://github.com/DS-2018-1/descarteaqui/wiki/Plano-de-Gerenciamento-de-Requisitos)
   * :white_check_mark:  [Cronograma](https://github.com/DS-2018-1/descarteaqui/wiki/Cronograma)
-
+* :white_check_mark: [Metodologias Utilizadas](https://github.com/DS-2018-1/descarteaqui/wiki/Metodologias-Utilizadas)
+* :white_check_mark: [Released Notes](https://github.com/DS-2018-1/descarteaqui/wiki/Released-Notes)
+* :white_check_mark: [Apresentações](https://github.com/DS-2018-1/descarteaqui/wiki/Apresentações)
+* :white_check_mark: [Postmortem](https://github.com/DS-2018-1/descarteaqui/wiki/Postmortem)
 * :white_check_mark:  [Documento de Arquitetura](https://github.com/DS-2018-1/descarteaqui/wiki/Documento-de-Arquitetura)
 * :arrows_counterclockwise:  [Documento de Visão](https://github.com/DS-2018-1/descarteaqui/wiki/Documento-de-Vis%C3%A3o)
 
