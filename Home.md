@@ -1,4 +1,4 @@
-# Desenvolvimento de Software (Descarte Aqui)
+# Descarte Aqui
 <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT"></a>
 <a href='https://www.python.org/'><img src='https://img.shields.io/badge/Made%20with-Python-1f425f.svg' alt='python' /></a> 
 
@@ -54,4 +54,6 @@
 
 
 ## ℹ️ Procedimentos para o uso do Software
+* ### Instalação
 
+* ### Execução
